@@ -1,6 +1,0 @@
-2026-03-25 20:19:17,126 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'price': None}
-2026-03-25 20:19:17,126 - INFO - Response: {'orderId': 744835, 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 'market price'}
-2026-03-25 20:20:36,662 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 30000.0}
-2026-03-25 20:20:36,663 - INFO - Response: {'orderId': 690595, 'status': 'NEW', 'executedQty': 0, 'avgPrice': 30000.0}
-2026-03-25 20:21:58,002 - INFO - Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 30000.0}
-2026-03-25 20:21:58,009 - INFO - Response: {'orderId': 633328, 'status': 'NEW', 'executedQty': 0, 'avgPrice': 30000.0}
